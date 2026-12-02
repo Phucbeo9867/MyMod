@@ -1,2 +1,0 @@
-# MyMod
-MyMod
